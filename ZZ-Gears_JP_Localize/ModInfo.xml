@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xml>
+	<Name value="GearsJPLocalize" />
+	<DisplayName value="Gears日本語ローカライズ" />
+	<Description value="Gearsの日本語翻訳ファイルです。" />
+	<Author value="Funukemaguro" />
+	<Version value="1.0" />
+	<Website value="" />
+	<SkipWithAntiCheat value="true" />
+</xml>

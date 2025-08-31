@@ -1,0 +1,8 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,Context / Alternate Text,japanese
+
+IZYMeleeT4BladeKatana,items,gun,,Katana (T4),断平(T4),,,,,,,,,,,,,,
+IZYMeleeT4BladeKatanaDesc,items,gun,,,なぁお兄ちゃん、チャカと断平どっちが強いと思う？極道の喧嘩の場合な…いつも断平が勝つんだよ\n\n軽攻撃とパワー攻撃を左クリックに統合\n右クリックでブロック。\n高度な修理キットで修理[ff8000]攻撃速度は105のままにする必要があります[-],,,,,,,,,,,,,
+IZYMeleeT4SledghammerSpikeMace,items,gun,,Spike Mace(T4),スパイクメイス(T4),,,,,,,,,,,,,,
+IZYMeleeT4SledghammerSpikeMaceDesc,items,gun,,,両手持ちのスパイクメイス。\n軽攻撃とパワー攻撃を1つに統合。\n右クリックでブロック。\n高度な修理キットで修理\n解体してスレッジハンマーの部品に。\n[ff8000]攻撃速度は52のままにする必要があります[-].,,,,,,,,,,,,,,,
+IZYMeleeT4SpearPoleAxe,items,gun,,PoleAxe(T4),ポールアックス(T4),,,,,,,,,,,,,,
+IZYMeleeT4SpearPoleAxeDesc,items,gun,,,両手持ちの多目的武器。\n左クリックで水平方向に攻撃します。\n右クリックで通常の槍のように突き刺します。\n高度な修理キットで修理します\n解体して槍の部品に\n[ff8000]攻撃速度は 60 のままにする必要があります[-],,,,,,,,,,,,,,,
